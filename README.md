@@ -1,10 +1,10 @@
-# QRfri
-
 <p align="center">
-  <img src="assets/horizontal.png" alt="QRfri" height="96">
+  <img src="https://raw.githubusercontent.com/AndyCG03/andy_clemente_portfolio/main/public/projects/card-qrfri.webp" alt="QRfri" width="100%">
 </p>
 
-<p align="center">Generador, personalizador y lector de códigos QR privado, local y offline-first.</p>
+<h1 align="center">QRfri</h1>
+
+<p align="center">Crea, personaliza y escanea códigos QR sin cuenta ni servidor</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Flutter-3.38.6-3730E0?logo=flutter&logoColor=white" alt="Flutter 3.38.6">
@@ -170,3 +170,10 @@ No subas credenciales, archivos `.env` reales, backups con datos personales ni a
 ## Licencia
 
 Este proyecto todavía no define una licencia de distribución. Añade una licencia antes de publicar QRfri fuera de tu equipo.
+
+---
+
+<p align="center">
+  <sub>Desarrollado por <a href="https://andyclemente.com"><b>Andy Clemente Gago</b></a><br>
+  <a href="https://andyclemente.com">andyclemente.com</a> · <a href="https://github.com/AndyCG03">GitHub</a> · <a href="https://www.linkedin.com/in/andy-clemente-gago/">LinkedIn</a></sub>
+</p>
